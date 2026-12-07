@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Point the Registry website link to the public distribution documentation on GitHub.
+
 ## 0.1.1
 
 - Record the canonical distribution repository and its default branch in the release metadata.
