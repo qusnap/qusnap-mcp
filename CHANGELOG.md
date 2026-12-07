@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Record the canonical distribution repository and its default branch in the release metadata.
+
 ## 0.1.0
 
 - First distribution snapshot for the existing hosted qusnap MCP service.

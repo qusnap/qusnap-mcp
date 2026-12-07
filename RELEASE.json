@@ -1,10 +1,14 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpVersion": "0.3.3",
   "registryVersion": "0.1.1",
+  "distributionRepository": {
+    "url": "https://github.com/qusnap/qusnap-mcp",
+    "defaultBranch": "main"
+  },
   "toolContractSha256": "e7261231e7521104e04107879c55f6f4f441cf2f67273dba4c148bae8cafbbb8",
   "sha256": {
-    "CHANGELOG.md": "d45ec555da171d0dd71cbfbe4c8592d5d774f92006f8fad473182ad19309abed",
+    "CHANGELOG.md": "f0c996c66b5f4b2a680cf1a8b6178e7d14a70358d38d8705c4bf4a5d04dca583",
     "README.md": "cc749bfac59e698830784ed2d5792fe5ab1cfd77653a4e4096344f36919be8ee",
     "README.pl.md": "4fb2c081118578a5c512d6cf4a761ef84d1ed4a6adbe3969d57370132d40072a",
     "SECURITY.md": "7d976255f45fb25f1c75a3b4f61dac7d23730661d71a56a4043b43059bdb1fc5",
