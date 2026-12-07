@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "mcpVersion": "0.3.3",
+  "registryVersion": "0.1.1",
+  "toolContractSha256": "e7261231e7521104e04107879c55f6f4f441cf2f67273dba4c148bae8cafbbb8",
+  "sha256": {
+    "CHANGELOG.md": "d45ec555da171d0dd71cbfbe4c8592d5d774f92006f8fad473182ad19309abed",
+    "README.md": "cc749bfac59e698830784ed2d5792fe5ab1cfd77653a4e4096344f36919be8ee",
+    "README.pl.md": "4fb2c081118578a5c512d6cf4a761ef84d1ed4a6adbe3969d57370132d40072a",
+    "SECURITY.md": "7d976255f45fb25f1c75a3b4f61dac7d23730661d71a56a4043b43059bdb1fc5",
+    "configs/vscode.json": "3997dac8b7f69f3d66542e66c807304fae89a413e056f225649270645d551fb7",
+    "examples/list-tools.sh": "612824c03bba780a6ca84db0753bcc9d9cfd850cc2c6bfc7826085f42ca38e8c",
+    "schemas/tools.json": "e7261231e7521104e04107879c55f6f4f441cf2f67273dba4c148bae8cafbbb8",
+    "server.json": "abad32c3905c46a510027c2abf6eb971e1692f6a1e802ad5862c16d87a2e4dd3"
+  }
+}

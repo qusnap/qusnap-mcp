@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pl.qusnap/mcp",
+  "description": "Real estate photography in Poland: packages, price estimates and service availability.",
+  "title": "qusnap",
+  "version": "0.1.1",
+  "websiteUrl": "https://qusnap.pl/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.qusnap.pl/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://qusnap.pl/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
