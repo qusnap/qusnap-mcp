@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Restore `qusnap.pl` as the website link in the MCP Registry listing.
+
 ## 0.1.2
 
 - Point the Registry website link to the public distribution documentation on GitHub.
