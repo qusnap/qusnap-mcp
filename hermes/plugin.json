@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qusnap",
+  "version": "0.1.0",
+  "description": "Browse qusnap real estate photography packages, base prices, and estimated service dates in Poland.",
+  "author": {
+    "name": "QUSNAP Sp. z o.o.",
+    "url": "https://qusnap.pl/"
+  },
+  "homepage": "https://qusnap.pl/ai/",
+  "repository": "https://github.com/qusnap/qusnap-mcp",
+  "keywords": ["real estate", "photography", "Poland", "pricing", "mcp"]
+}
